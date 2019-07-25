@@ -340,7 +340,7 @@ If you enable Kodi Auto-Shutdown options in Kodi System Settings they will not t
 === Changing Screensaver volume will not work when using audio Pass-Through ===
 If you have Audio-Passthrough enabled in your audio settings then the ability to reduce the volume of the screensaver will not function. This is because you have removed Kodi's control of the audio. If you wish to set the volume to zero, then there is an option to "Suspend The Audio Engine"
 === Using password protected profiles will prompt before screensaver starts ===
-If you have a password protected profile and try and launch VideoScreensaver, then you will be prompted for the password '''''before''''' the screensaver starts instead of after. One alternative is to use [https://github.com/robwebset/script.pinsentry PinSentry] instead of profiles.
+If you have a password protected profile and try and launch VideoScreensaver, then you will be prompted for the password '''''before''''' the screensaver starts instead of after. One alternative is to use [https://github.com/malvinas2/script.pinsentry PinSentry] instead of profiles.
 <br />
 
 == FAQ ==
