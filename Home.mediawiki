@@ -11,7 +11,6 @@ The following overlay images are supplied with the addon.
 | [[https://github.com/robwebset/screensaver.video/raw/master/resources/skins/Default/media/WindowFrame2.png|Window Frame 2|none|thumb|100px]]
 |}
 <br />
-<br />
 == Weather ==
 VideoScreensaver can display the latest weather information in the top left hand corner of the screen if you wish. This feature makes use of the standard set of Weather addons available in the official Kodi repository, and can be configured via the VideoScreensaver settings.
 <br />
@@ -172,8 +171,6 @@ If you have a password protected profile and try and launch VideoScreensaver, th
 <br />
 
 == FAQ ==
-=== Where are the built in videos stored after download? ===
-The location of the video files will vary depending on the OS where Kodi is installed. The location can be retrieved by switching the "Video Selection" option in settings to "User Defined". This will then display the full path in the "Select Videos Folder/File" setting.
 === Can Kodi play music or radio while showing a screensaver video? ===
 Unfortunately this is not possible. This is because Kodi can only play one media type at a time.
 <br />
