@@ -6,9 +6,9 @@ VideoScreensaver is a screensaver that will play a video file when the screensav
 == Built-In Overlay Images ==
 The following overlay images are supplied with the addon.
 {|
-| [[https://github.com/robwebset/screensaver.video/raw/master/resources/skins/Default/media/PictureFrame1.png|Picture Frame 1|none|thumb|100px]]
-| [[https://github.com/robwebset/screensaver.video/raw/master/resources/skins/Default/media/WindowFrame1.png|Window Frame 1|none|thumb|100px]]
-| [[https://github.com/robwebset/screensaver.video/raw/master/resources/skins/Default/media/WindowFrame2.png|Window Frame 2|none|thumb|100px]]
+| [[https://github.com/malvinas2/screensaver.video/raw/master/resources/skins/Default/media/PictureFrame1.png|Picture Frame 1|none|thumb|100px]]
+| [[https://github.com/malvinas2/screensaver.video/raw/master/resources/skins/Default/media/WindowFrame1.png|Window Frame 1|none|thumb|100px]]
+| [[https://github.com/malvinas2/screensaver.video/raw/master/resources/skins/Default/media/WindowFrame2.png|Window Frame 2|none|thumb|100px]]
 |}
 <br />
 == Weather ==
